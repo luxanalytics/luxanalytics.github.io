@@ -192,3 +192,50 @@ h1 span {
     font-weight: bold;
     letter-spacing: 1px;
 }
+
+/* ========================================
+   CHAPTER CONTENT
+   ======================================== */
+
+.chapter-intro {
+    margin: 24px 0;
+    line-height: 1.6;
+}
+
+.chapter-intro h2 {
+    color: var(--brand-pink);
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.chapter-subtitle {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.chapter-instructions {
+    background-color: var(--soft-pink);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: 24px 0;
+    line-height: 1.6;
+}
+
+/* Mobile chapter content */
+
+@media (max-width: 600px) {
+
+    .chapter-intro h2 {
+        font-size: 1.5rem;
+    }
+
+    .chapter-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .chapter-instructions {
+        padding: 14px 16px;
+    }
+
+}
