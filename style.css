@@ -335,3 +335,16 @@ h1 span {
     }
 
 }
+
+/* ========================================
+   EXTERNAL LINK INDICATORS
+   ======================================== */
+
+a[target="_blank"]::after {
+    content: " ↗";
+    display: inline-block;
+    margin-left: 4px;
+    font-size: 0.9em;
+}
+
+
