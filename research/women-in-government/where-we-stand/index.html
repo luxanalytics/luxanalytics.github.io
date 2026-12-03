@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Where We Stand Today | LuxAnalytics</title>
+
+    <link rel="stylesheet" href="/style.css">
+
+    <script type="module"
+        src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js">
+    </script>
+</head>
+
+<body>
+
+  <header class="site-header">
+        <h1>Lux<span>Analytics</span></h1>
+        <p>empowerment through information</p>
+    </header>
+
+<!-- SITE NAVIGATION -->
+
+<nav class="site-nav" aria-label="Main navigation">
+    <a href="/">Home</a>
+    <a href="/research/" class="active">Research</a>
+    <a href="/about.html">About</a>
+</nav>
+
+   
+    <main class="site-content">
+
+    <!-- CHAPTER NAVIGATION -->
+
+    <div class="page-container">
+        <a class="back-link" href="/research/women-in-government/">
+            ← Women in Government
+        </a>
+
+        <p class="project-label">PROJECT 001 / CHAPTER 02</p>
+    </div>
+      
+        <tableau-viz
+            id="where-we-stand-viz"
+            src="https://public.tableau.com/shared/MMC9F9MNG"
+            width="100%"
+            height="1900px"
+            hide-tabs
+            toolbar="hidden">
+        </tableau-viz>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 LuxAnalytics</p>
+    </footer>
+
+</body>
+
+</html>
