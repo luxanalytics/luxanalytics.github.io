@@ -60,3 +60,47 @@ h1 span {
     background-color: var(--soft-pink);
     font-size: 14px;
 }
+
+/* ========================================
+   SITE NAVIGATION
+   ======================================== */
+
+.site-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 16px 20px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5dce1;
+}
+
+.site-nav a {
+    color: #302c2d;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 6px 0;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a.active {
+    color: #8c2354;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 600px) {
+    .site-nav {
+        gap: 20px;
+        padding: 12px 10px;
+    }
+
+    .site-nav a {
+        font-size: 14px;
+    }
+}
