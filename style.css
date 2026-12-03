@@ -206,20 +206,35 @@ h1 span {
     color: var(--brand-pink);
     font-size: 2rem;
     line-height: 1.2;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
 }
 
 .chapter-subtitle {
     font-size: 1.2rem;
     font-weight: bold;
+    margin-top: 0;
+    line-height: 1.4;
 }
 
-.chapter-instructions {
+.chapter-context {
     background-color: var(--soft-pink);
     border-radius: 12px;
     padding: 16px 20px;
     margin: 24px 0;
     line-height: 1.6;
+}
+
+.chapter-context p {
+    margin: 0;
+}
+
+.chapter-instructions {
+    margin: 20px 0 12px;
+    line-height: 1.6;
+}
+
+.chapter-instructions p {
+    margin: 0;
 }
 
 /* Mobile chapter content */
@@ -234,7 +249,7 @@ h1 span {
         font-size: 1.1rem;
     }
 
-    .chapter-instructions {
+    .chapter-context {
         padding: 14px 16px;
     }
 
