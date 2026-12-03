@@ -173,3 +173,22 @@ h1 span {
     }
 
 }
+
+/* CHAPTER NAVIGATION */
+
+.back-link {
+    color: #88204f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.project-label {
+    color: #88204f;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
