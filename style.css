@@ -1,33 +1,62 @@
 
-/* LuxAnalytics - Main CSS Stylesheet */
-
-/* LuxAnalytics colors */
 :root {
-    --raspberry: #B32B65;
-    --blush: #F8E8EF;
-    --paper: #FAF8F5;
-    --ink: #302B30;
-    --muted: #716A70;
+    --brand-pink: #8C2457;
+    --brand-dark: #302B30;
+    --background: #FFFFFF;
+    --soft-pink: #F7F1F4;
 }
 
-/* General page styling */
 body {
-    background-color: var(--paper);
-    color: var(--ink);
-    font-family: Roboto, sans-serif;
-    line-height: 1.6;
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 40px 24px;
-}
-
-/* Headings */
-h1, h2, h3 {
+    margin: 0;
+    background-color: var(--background);
+    color: var(--brand-dark);
     font-family: "Courier New", monospace;
-    color: var(--raspberry);
 }
 
-/* Links */
-a {
-    color: var(--raspberry);
+h1 {
+    font-size: 48px;
+    color: var(--brand-pink);
+    margin-bottom: 8px;
+}
+
+h1 span {
+    color: var(--brand-dark);
+}
+
+
+/* Website header */
+
+.site-header {
+    padding: 30px 24px;
+    text-align: center;
+    background-color: var(--soft-pink);
+    border-bottom: 1px solid var(--brand-pink);
+}
+
+.site-header h1 {
+    margin-top: 0;
+}
+
+.site-header p {
+    margin: 0;
+    font-size: 16px;
+}
+
+
+/* Main page content */
+
+.site-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+
+/* Website footer */
+
+.site-footer {
+    padding: 24px;
+    text-align: center;
+    background-color: var(--soft-pink);
+    font-size: 14px;
 }
