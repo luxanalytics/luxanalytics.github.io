@@ -1,0 +1,33 @@
+
+/* LuxAnalytics - Main CSS Stylesheet */
+
+/* LuxAnalytics colors */
+:root {
+    --raspberry: #B32B65;
+    --blush: #F8E8EF;
+    --paper: #FAF8F5;
+    --ink: #302B30;
+    --muted: #716A70;
+}
+
+/* General page styling */
+body {
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: Roboto, sans-serif;
+    line-height: 1.6;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: "Courier New", monospace;
+    color: var(--raspberry);
+}
+
+/* Links */
+a {
+    color: var(--raspberry);
+}
