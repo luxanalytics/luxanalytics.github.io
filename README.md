@@ -1,2 +1,3 @@
 # luxanalytics.github.io
-Independent civic research, data visualization and accessible public education.
+empowerment through information
+independent civic research & data visualization
