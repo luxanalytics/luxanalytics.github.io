@@ -512,10 +512,25 @@ tableau-viz {
 
 @media (max-width: 600px) {
     .chapter-navigation {
-        gap: 20px;
+        flex-wrap: nowrap;
+        gap: 12px;
+        margin-bottom: 16px;
+    }
+
+    .chapter-navigation > div {
+        flex: 1;
+        min-width: 0;
     }
 
     .chapter-navigation a {
-        font-size: 0.9rem;
+        font-size: 0.8rem;
+        line-height: 1.4;
+    }
+
+    .chapter-navigation .project-label,
+    .chapter-nav-label {
+        font-size: 0.65rem;
+        letter-spacing: 0.5px;
+        margin: 8px 0 0;
     }
 }
