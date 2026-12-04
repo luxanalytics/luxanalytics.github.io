@@ -428,10 +428,19 @@ a[target="_blank"]::after {
 .featured-project-text {
     min-width: 0;
 }
+.featured-project-text a {
+    color: var(--brand-pink);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.featured-project-text a:hover {
+    text-decoration: underline;
+}
 
 .featured-project-image {
     width: 100%;
-    max-width: 420px;
+    max-width: 300px;
     justify-self: center;
 }
 
