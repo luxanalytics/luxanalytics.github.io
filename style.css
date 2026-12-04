@@ -420,8 +420,8 @@ a[target="_blank"]::after {
 
 .featured-project-layout {
     display: grid;
-    grid-template-columns: 3fr 2fr;
-    gap: 32px;
+    grid-template-columns: 1fr 300px;
+    gap: 40px;
     align-items: center;
 }
 
