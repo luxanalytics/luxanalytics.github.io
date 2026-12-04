@@ -482,7 +482,7 @@ tableau-viz {
     align-items: flex-start;
     flex-wrap: wrap;
     gap: 16px;
-    margin-bottom: 24px;
+    margin: 20px 0;
 }
 
 .chapter-navigation a {
@@ -496,6 +496,10 @@ tableau-viz {
     text-decoration: underline;
 }
 
+.chapter-nav-prev {
+    text-align: left;
+}
+
 .chapter-nav-next {
     text-align: right;
     margin-left: auto;
@@ -505,7 +509,13 @@ tableau-viz {
     color: var(--brand-pink);
     font-size: 0.8rem;
     letter-spacing: 1px;
-    margin: 12px 0 0;
+    margin: 8px 0 0;
+}
+
+.chapter-nav-divider {
+    border: 0;
+    border-top: 1px solid #e5dce1;
+    margin: 20px 0;
 }
 
 /* CHAPTER NAVIGATION - MOBILE */
@@ -514,7 +524,7 @@ tableau-viz {
     .chapter-navigation {
         flex-wrap: nowrap;
         gap: 12px;
-        margin-bottom: 16px;
+        margin: 16px 0;
     }
 
     .chapter-navigation > div {
