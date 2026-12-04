@@ -347,4 +347,71 @@ a[target="_blank"]::after {
     font-size: 0.9em;
 }
 
+/* ========================================
+   EDUCATIONAL GRAPHICS
+   ======================================== */
 
+/* Optional wider educational card layout */
+
+.chapter-resources--wide {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+
+
+/* Educational pictograms */
+
+.pictogram-group {
+    margin: 24px 0;
+}
+
+.pictogram-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.pictogram-percentage {
+    color: var(--brand-pink);
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.pictogram-people {
+    display: grid;
+    grid-template-columns: repeat(20, minmax(0, 1fr));
+    gap: 4px;
+}
+
+.pictogram-person {
+    display: block;
+    width: 100%;
+    height: auto;
+    color: #B7B1AD;
+}
+
+.pictogram-person--highlighted {
+    color: var(--brand-pink);
+}
+
+.pictogram-takeaway {
+    border-top: 1px solid #e5dce1;
+    padding-top: 16px;
+    font-style: italic;
+}
+
+
+/* Mobile educational graphics */
+
+@media (max-width: 600px) {
+
+    .chapter-resources--wide {
+        grid-template-columns: 1fr;
+    }
+
+    .pictogram-people {
+        grid-template-columns: repeat(10, minmax(0, 1fr));
+    }
+
+}
