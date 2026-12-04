@@ -472,3 +472,50 @@ tableau-viz {
     display: block;
     width: 100%;
 }
+
+
+/* CHAPTER NAVIGATION */
+
+.chapter-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.chapter-navigation a {
+    color: var(--brand-pink);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.chapter-navigation a:hover,
+.chapter-navigation a:focus-visible {
+    text-decoration: underline;
+}
+
+.chapter-nav-next {
+    text-align: right;
+    margin-left: auto;
+}
+
+.chapter-nav-label {
+    color: var(--brand-pink);
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    margin: 12px 0 0;
+}
+
+/* CHAPTER NAVIGATION - MOBILE */
+
+@media (max-width: 600px) {
+    .chapter-navigation {
+        gap: 20px;
+    }
+
+    .chapter-navigation a {
+        font-size: 0.9rem;
+    }
+}
