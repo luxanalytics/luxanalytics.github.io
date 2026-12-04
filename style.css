@@ -415,3 +415,43 @@ a[target="_blank"]::after {
     }
 
 }
+
+/* FEATURED PROJECT LAYOUT */
+
+.featured-project-layout {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.featured-project-text {
+    min-width: 0;
+}
+
+.featured-project-image {
+    width: 100%;
+    max-width: 420px;
+    justify-self: center;
+}
+
+.featured-project-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* FEATURED PROJECT - MOBILE */
+
+@media (max-width: 600px) {
+    .featured-project-layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .featured-project-image {
+        grid-row: 1;
+        max-width: 320px;
+    }
+}
