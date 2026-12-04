@@ -464,3 +464,15 @@ a[target="_blank"]::after {
         max-width: 320px;
     }
 }
+/* Tableau - Chapter 01 */
+
+.viz-generations {
+    display: block;
+    height: 550px;
+}
+
+@media (max-width: 600px) {
+    .viz-generations {
+        height: 700px;
+    }
+}
