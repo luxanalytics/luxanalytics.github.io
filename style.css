@@ -426,6 +426,10 @@ a[target="_blank"]::after {
 
 /* FEATURED PROJECT LAYOUT */
 
+.homepage .project-card {
+    background-color: var(--warm-ivory);
+}
+
 .featured-project-layout {
     display: grid;
     grid-template-columns: 1fr 300px;
