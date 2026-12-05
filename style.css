@@ -1,9 +1,17 @@
-
 :root {
     --brand-pink: #8C2457;
     --brand-dark: #302B30;
     --background: #FFFFFF;
     --soft-pink: #F7F1F4;
+    --warm-ivory: #F8F5ED;
+
+    --theme-background: var(--warm-ivory);
+}
+
+/* PROJECT 001 - WOMEN IN GOVERNMENT */
+
+.project-001 {
+    --theme-background: var(--soft-pink);
 }
 
 body {
@@ -29,7 +37,7 @@ h1 span {
 .site-header {
     padding: 30px 24px;
     text-align: center;
-    background-color: var(--soft-pink);
+    background-color: var(--theme-background);
     border-bottom: 1px solid var(--brand-pink);
 }
 
@@ -57,7 +65,7 @@ h1 span {
 .site-footer {
     padding: 24px;
     text-align: center;
-    background-color: var(--soft-pink);
+    background-color: var(--theme-background);
     font-size: 14px;
 }
 
