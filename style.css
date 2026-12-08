@@ -133,6 +133,50 @@ h1 span {
     line-height: 1.6;
 }
 
+/* Research library project grid */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 30px 0;
+}
+
+.project-grid .project-card {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Research project thumbnails */
+
+.project-thumbnail {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1200 / 630;
+    object-fit: contain;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e5dce1;
+    box-sizing: border-box;
+}
+
+/* Align research links across cards */
+
+.project-grid .project-link {
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+/* Mobile research project grid */
+
+@media (max-width: 600px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
 /* Reusable research project cards */
 
 .project-card {
