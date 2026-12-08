@@ -1735,16 +1735,13 @@ body {
     width: 100%;
 }
 
-/* TABLEAU - MOBILE EMBED HEIGHT AND SPACING */
-
+/* Edition 01 - Mobile Tableau map spacing */
 @media (max-width: 600px) {
+    .historical-map-embed {
+        height: auto;
+    }
+
     .historical-map-embed tableau-viz {
         height: 527px;
-    }
-}
-
-@media (max-width: 500px) {
-    .historical-map-embed {
-        height: 420px;
     }
 }
